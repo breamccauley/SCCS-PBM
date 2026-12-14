@@ -7,13 +7,13 @@ library(phytools)
 ## TIGHT SAMPLE
 
 #Read in NEXUS file of SCCS_Tree phylogenetic tree
-SCCS_Tree<-read.tree("~/SCCS_Supertree.tre")
+SCCS_Tree<-read.tree("~/Documents/SCCS-PBM/Data/SCCS_Supertree.tre")
 
 #Ladderize SCCS_Tree
 SCCS_Tree<-ladderize(SCCS_Tree, right = TRUE)
 
 # Read data into R
-SCCS_PBM_PA_Tight <- read.csv("~/SCCS_PBM_Data_Tight.csv")
+SCCS_PBM_PA_Tight <- read.csv("~/Documents/SCCS-PBM/Data/SCCS_PBM_Data_Tight.csv")
 
 # Set row names as 'node' column
 rownames(SCCS_PBM_PA_Tight) = SCCS_PBM_PA_Tight$Node
@@ -69,7 +69,7 @@ TAT_Female<-setNames(TAT_MF_subset$TAT_F,rownames(TAT_MF_subset))
 #Run pagel's discrete test of correlated evolution
 fit.TAT_MF <- fitPagel(TAT_MF_subset_Sample,TAT_Male,TAT_Female)
 
-saveRDS(fit.TAT_MF, "~/fit.TAT_MF_Tight.rds")
+saveRDS(fit.TAT_MF, "~/Documents/SCCS-PBM/Models/Correlated_Evolution/Tight/Types/fit.TAT_MF_Tight.rds")
 
 ## Puncture tattooing
 # Create subsets of data for correlated evolution
@@ -91,7 +91,7 @@ TAT_Puncture_Female<-setNames(TAT_Punture_MF_subset$TAT_F_Puncture,rownames(TAT_
 #Run pagel's discrete test of correlated evolution
 fit.TAT_Puncture_MF <- fitPagel(TAT_Puncture_MF_subset_Sample,TAT_Puncture_Male,TAT_Puncture_Female)
 
-saveRDS(fit.TAT_Puncture_MF, "~/fit.TAT_Puncture_MF_Tight.rds")
+saveRDS(fit.TAT_Puncture_MF, "~/Documents/SCCS-PBM/Models/Correlated_Evolution/Tight/Subtypes/fit.TAT_Puncture_MF_Tight.rds")
 
 ## Scarification
 #Prune SCCS_Tree to  sample
@@ -107,7 +107,7 @@ SCA_Female<-setNames(SCA_MF_subset$SCA_F,rownames(SCA_MF_subset))
 #Run pagel's discrete test of correlated evolution
 fit.SCA_MF <- fitPagel(SCA_MF_subset_Sample,SCA_Male,SCA_Female)
 
-saveRDS(fit.SCA_MF, "~/fit.SCA_MF_Tight.rds")
+saveRDS(fit.SCA_MF, "~/Documents/SCCS-PBM/Models/Correlated_Evolution/Tight/Types/fit.SCA_MF_Tight.rds")
 
 
 ## Slicing scarification
@@ -130,7 +130,7 @@ SCA_Slice_Female<-setNames(SCA_Slice_MF_subset$SCA_F_Cut_Slice,rownames(SCA_Slic
 #Run pagel's discrete test of correlated evolution
 fit.SCA_Slice_MF <- fitPagel(SCA_Slice_MF_subset_Sample,SCA_Slice_Male,SCA_Slice_Female)
 
-saveRDS(fit.SCA_Slice_MF, "~/fit.SCA_Slice_MF_Tight.rds")
+saveRDS(fit.SCA_Slice_MF, "~/Documents/SCCS-PBM/Models/Correlated_Evolution/Tight/Subtypes/fit.SCA_Slice_MF_Tight.rds")
 
 ## Piercing
 #Prune SCCS_Tree to  sample
@@ -146,7 +146,7 @@ PIE_Female<-setNames(PIE_MF_subset$PIE_F,rownames(PIE_MF_subset))
 #Run pagel's discrete test of correlated evolution
 fit.PIE_MF <- fitPagel(PIE_MF_subset_Sample,PIE_Male,PIE_Female)
 
-saveRDS(fit.PIE_MF, "~/fit.PIE_MF_Tight.rds")
+saveRDS(fit.PIE_MF, "~/Documents/SCCS-PBM/Models/Correlated_Evolution/Tight/Types/fit.PIE_MF_Tight.rds")
 
 ## Enlarged earlobe piercing
 # Create subsets of data for correlated evolution
@@ -168,7 +168,7 @@ PIE_LobeEnlarge_Female<-setNames(PIE_LobeEnlarge_MF_subset$PIE_F_Earlobe_Enlarge
 #Run pagel's discrete test of correlated evolution
 fit.PIE_LobeEnlarge_MF <- fitPagel(PIE_LobeEnlarge_MF_subset_Sample,PIE_LobeEnlarge_Male,PIE_LobeEnlarge_Female)
 
-saveRDS(fit.PIE_LobeEnlarge_MF, "~/fit.PIE_LobeEnlarge_MF_Tight.rds")
+saveRDS(fit.PIE_LobeEnlarge_MF, "~/Documents/SCCS-PBM/Models/Correlated_Evolution/Tight/Subtypes/fit.PIE_LobeEnlarge_MF_Tight.rds")
 
 ## Septum piercing
 # Create subsets of data for correlated evolution
@@ -190,7 +190,7 @@ PIE_Septum_Female<-setNames(PIE_Septum_MF_subset$PIE_F_Nose_Septum,rownames(PIE_
 #Run pagel's discrete test of correlated evolution
 fit.PIE_Septum_MF <- fitPagel(PIE_Septum_MF_subset_Sample,PIE_Septum_Male,PIE_Septum_Female)
 
-saveRDS(fit.PIE_Septum_MF, "~/fit.PIE_Septum_MF_Tight.rds")
+saveRDS(fit.PIE_Septum_MF, "~/Documents/SCCS-PBM/Models/Correlated_Evolution/Tight/Subtypes/fit.PIE_Septum_MF_Tight.rds")
 
 ## Labret piercing
 # Create subsets of data for correlated evolution
@@ -212,7 +212,7 @@ PIE_Labret_Female<-setNames(PIE_Labret_MF_subset$PIE_F_Lip_Labret,rownames(PIE_L
 #Run pagel's discrete test of correlated evolution
 fit.PIE_Labret_MF <- fitPagel(PIE_Labret_MF_subset_Sample,PIE_Labret_Male,PIE_Labret_Female)
 
-saveRDS(fit.PIE_Labret_MF, "~/fit.PIE_Labret_MF_Tight.rds")
+saveRDS(fit.PIE_Labret_MF, "~/Documents/SCCS-PBM/Models/Correlated_Evolution/Tight/Subtypes/fit.PIE_Labret_MF_Tight.rds")
 
 ## Genital Modification
 #Prune SCCS_Tree to  sample
@@ -228,7 +228,7 @@ GEN_Female<-setNames(GEN_MF_subset$GEN_F,rownames(GEN_MF_subset))
 #Run pagel's discrete test of correlated evolution
 fit.GEN_MF <- fitPagel(GEN_MF_subset_Sample,GEN_Male,GEN_Female)
 
-saveRDS(fit.GEN_MF, "~/fit.GEN_MF_Tight.rds")
+saveRDS(fit.GEN_MF, "~/Documents/SCCS-PBM/Models/Correlated_Evolution/Tight/Types/fit.GEN_MF_Tight.rds")
 
 ## Circumcision and Clitoridectomy
 # Create subsets of data for correlated evolution
@@ -250,7 +250,7 @@ GEN_CircumClitoridectomy_Female<-setNames(GEN_CircumClitoridectomy_MF_subset$GEN
 #Run pagel's discrete test of correlated evolution
 fit.GEN_CircumClitoridectomy_MF <- fitPagel(GEN_CircumClitoridectomy_MF_subset_Sample,GEN_CircumClitoridectomy_Male,GEN_CircumClitoridectomy_Female)
 
-saveRDS(fit.GEN_CircumClitoridectomy_MF, "~/fit.GEN_CircumClitoridectomy_MF_Tight.rds")
+saveRDS(fit.GEN_CircumClitoridectomy_MF, "~/Documents/SCCS-PBM/Models/Correlated_Evolution/Tight/Subtypes/fit.GEN_CircumClitoridectomy_MF_Tight.rds")
 
 ## Circumcision and Clitoral Excision
 # Create subsets of data for correlated evolution
@@ -272,7 +272,7 @@ GEN_CircumClitExcis_Female<-setNames(GEN_CircumClitExcis_MF_subset$GEN_F_Clitora
 #Run pagel's discrete test of correlated evolution
 fit.GEN_CircumClitExcis_MF <- fitPagel(GEN_CircumClitExcis_MF_subset_Sample,GEN_CircumClitExcis_Male,GEN_CircumClitExcis_Female)
 
-saveRDS(fit.GEN_CircumClitExcis_MF, "~/fit.GEN_CircumClitExcis_MF_Tight.rds")
+saveRDS(fit.GEN_CircumClitExcis_MF, "~/Documents/SCCS-PBM/Models/Correlated_Evolution/Tight/Subtypes/fit.GEN_CircumClitExcis_MF_Tight.rds")
 
 ## Circumcision and Clitoral Cutting
 # Create new column that merges clitoridectomy and clitoral excision into one
@@ -304,7 +304,7 @@ GEN_CircumClitorisCut_Female<-setNames(GEN_CircumClitorisCut_MF_subset$GEN_F_Cli
 #Run pagel's discrete test of correlated evolution
 fit.GEN_CircumClitorisCut_MF <- fitPagel(GEN_CircumClitorisCut_MF_subset_Sample,GEN_CircumClitorisCut_Male,GEN_CircumClitorisCut_Female)
 
-saveRDS(fit.GEN_CircumClitorisCut_MF, "~/fit.GEN_CircumClitorisCut_MF_Tight.rds")
+saveRDS(fit.GEN_CircumClitorisCut_MF, "~/Documents/SCCS-PBM/Models/Correlated_Evolution/Tight/Subtypes/fit.GEN_CircumClitorisCut_MF_Tight.rds")
 
 ## Circumcision and Vulva Cutting
 # Create new column that merges clitoridectomy, clitoral excision, labial excision, introcision, and infibulation into one
@@ -344,7 +344,7 @@ GEN_CircumAllCutting_Female<-setNames(GEN_CircumAllCutting_MF_subset$GEN_F_AllCu
 #Run pagel's discrete test of correlated evolution
 fit.GEN_CircumAllCutting_MF <- fitPagel(GEN_CircumAllCutting_MF_subset_Sample,GEN_CircumAllCutting_Male,GEN_CircumAllCutting_Female)
 
-saveRDS(fit.GEN_CircumAllCutting_MF, "~/fit.GEN_CircumAllCutting_MF_Tight.rds")
+saveRDS(fit.GEN_CircumAllCutting_MF, "~/Documents/SCCS-PBM/Models/Correlated_Evolution/Tight/Subtypes/fit.GEN_CircumAllCutting_MF_Tight.rds")
 
 ## Circumcision and Labial Excision
 # Create subsets of data for correlated evolution
@@ -366,7 +366,7 @@ GEN_CircumLabExcise_Female<-setNames(GEN_CircumLabExcise_MF_subset$GEN_F_LabialE
 #Run pagel's discrete test of correlated evolution
 fit.GEN_CircumLabExcise_MF <- fitPagel(GEN_CircumLabExcise_MF_subset_Sample,GEN_CircumLabExcise_Male,GEN_CircumLabExcise_Female)
 
-saveRDS(fit.GEN_CircumLabExcise_MF, "~/fit.GEN_CircumLabExcise_MF_Tight.rds")
+saveRDS(fit.GEN_CircumLabExcise_MF, "~/Documents/SCCS-PBM/Models/Correlated_Evolution/Tight/Subtypes/fit.GEN_CircumLabExcise_MF_Tight.rds")
 
 ## Circumcision and Vulva Stretching
 # Create subsets of data for correlated evolution
@@ -388,7 +388,7 @@ GEN_CircumStretch_Female<-setNames(GEN_CircumStretch_MF_subset$GEN_F_Stretch,row
 #Run pagel's discrete test of correlated evolution
 fit.GEN_CircumStretch_MF <- fitPagel(GEN_CircumStretch_MF_subset_Sample,GEN_CircumStretch_Male,GEN_CircumStretch_Female)
 
-saveRDS(fit.GEN_CircumStretch_MF, "~/fit.GEN_CircumStretch_MF_Tight.rds")
+saveRDS(fit.GEN_CircumStretch_MF, "~/Documents/SCCS-PBM/Models/Correlated_Evolution/Tight/Subtypes/fit.GEN_CircumStretch_MF_Tight.rds")
 
 ## Amputation
 #Prune SCCS_Tree to  sample
@@ -404,7 +404,7 @@ AMP_Female<-setNames(AMP_MF_subset$AMP_F,rownames(AMP_MF_subset))
 #Run pagel's discrete test of correlated evolution
 fit.AMP_MF <- fitPagel(AMP_MF_subset_Sample,AMP_Male,AMP_Female)
 
-saveRDS(fit.AMP_MF, "~/fit.AMP_MF_Tight.rds")
+saveRDS(fit.AMP_MF, "~/Documents/SCCS-PBM/Models/Correlated_Evolution/Tight/Types/fit.AMP_MF_Tight.rds")
 
 ## Dental Modification
 #Prune SCCS_Tree to  sample
@@ -420,7 +420,7 @@ DEN_Female<-setNames(DEN_MF_subset$DEN_F,rownames(DEN_MF_subset))
 #Run pagel's discrete test of correlated evolution
 fit.DEN_MF <- fitPagel(DEN_MF_subset_Sample,DEN_Male,DEN_Female)
 
-saveRDS(fit.DEN_MF, "~/fit.DEN_MF_Tight.rds")
+saveRDS(fit.DEN_MF, "~/Documents/SCCS-PBM/Models/Correlated_Evolution/Tight/Types/fit.DEN_MF_Tight.rds")
 
 ## Bone Shaping
 #Prune SCCS_Tree to  sample
@@ -436,7 +436,7 @@ SHA_Female<-setNames(SHA_MF_subset$SHA_F,rownames(SHA_MF_subset))
 #Run pagel's discrete test of correlated evolution
 fit.SHA_MF <- fitPagel(SHA_MF_subset_Sample,SHA_Male,SHA_Female)
 
-saveRDS(fit.SHA_MF, "~/fit.SHA_MF_Tight.rds")
+saveRDS(fit.SHA_MF, "~/Documents/SCCS-PBM/Models/Correlated_Evolution/Tight/Types/fit.SHA_MF_Tight.rds")
 
 ## Cranial modification (actually exact same as general bone shaping)
 # Create subsets of data for correlated evolution
@@ -458,11 +458,11 @@ SHA_Cranial_Female<-setNames(SHA_Cranial_MF_subset$SHA_F_Cranial,rownames(SHA_Cr
 #Run pagel's discrete test of correlated evolution
 fit.SHA_Cranial_MF <- fitPagel(SHA_Cranial_MF_subset_Sample,SHA_Cranial_Male,SHA_Cranial_Female)
 
-saveRDS(fit.SHA_Cranial_MF, "~/fit.SHA_Cranial_MF_Tight.rds")
+saveRDS(fit.SHA_Cranial_MF, "~/Documents/SCCS-PBM/Models/Correlated_Evolution/Tight/Subtypes/fit.SHA_Cranial_MF_Tight.rds")
 
 # LOOSE SAMPLE
 # Read data into R
-SCCS_PBM_PA_Loose <- read.csv("~/SCCS_PBM_Data_Loose.csv")
+SCCS_PBM_PA_Loose <- read.csv("~/Documents/SCCS-PBM/Data/SCCS_PBM_Data_Loose.csv")
 
 # Set row names as 'node' column
 rownames(SCCS_PBM_PA_Loose) = SCCS_PBM_PA_Loose$Node
@@ -517,7 +517,7 @@ TAT_Female<-setNames(TAT_MF_subset$TAT_F,rownames(TAT_MF_subset))
 #Run pagel's discrete test of correlated evolution
 fit.TAT_MF_Loose <- fitPagel(TAT_MF_subset_Sample,TAT_Male,TAT_Female)
 
-saveRDS(fit.TAT_MF_Loose, "~/fit.TAT_MF_Loose.rds")
+saveRDS(fit.TAT_MF_Loose, "~/Documents/SCCS-PBM/Models/Correlated_Evolution/Loose/Types/fit.TAT_MF_Loose.rds")
 
 # Create subsets of data for correlated evolution
 TAT_Punture_MF_subset <- SCCS_PBM_PA_Loose %>%
@@ -538,7 +538,7 @@ TAT_Puncture_Female<-setNames(TAT_Punture_MF_subset$TAT_F_Puncture,rownames(TAT_
 #Run pagel's discrete test of correlated evolution
 fit.TAT_Puncture_MF <- fitPagel(TAT_Puncture_MF_subset_Sample,TAT_Puncture_Male,TAT_Puncture_Female)
 
-saveRDS(fit.TAT_Puncture_MF, "~/fit.TAT_Puncture_MF_Loose.rds")
+saveRDS(fit.TAT_Puncture_MF, "~/Documents/SCCS-PBM/Models/Correlated_Evolution/Loose/Subtypes/fit.TAT_Puncture_MF_Loose.rds")
 
 ## Scarification
 #Prune SCCS_Tree to  sample
@@ -554,7 +554,7 @@ SCA_Female<-setNames(SCA_MF_subset$SCA_F,rownames(SCA_MF_subset))
 #Run pagel's discrete test of correlated evolution
 fit.SCA_MF_Loose <- fitPagel(SCA_MF_subset_Sample,SCA_Male,SCA_Female)
 
-saveRDS(fit.SCA_MF_Loose, "~/fit.SCA_MF_Loose.rds")
+saveRDS(fit.SCA_MF_Loose, "~/Documents/SCCS-PBM/Models/Correlated_Evolution/Loose/Types/fit.SCA_MF_Loose.rds")
 
 ## Slicing scarification
 # Create subsets of data for correlated evolution
@@ -576,7 +576,7 @@ SCA_Slice_Female<-setNames(SCA_Slice_MF_subset$SCA_F_Cut_Slice,rownames(SCA_Slic
 #Run pagel's discrete test of correlated evolution
 fit.SCA_Slice_MF <- fitPagel(SCA_Slice_MF_subset_Sample,SCA_Slice_Male,SCA_Slice_Female)
 
-saveRDS(fit.SCA_Slice_MF, "~/fit.SCA_Slice_MF_Loose.rds")
+saveRDS(fit.SCA_Slice_MF, "~/Documents/SCCS-PBM/Models/Correlated_Evolution/Loose/Subtypes/fit.SCA_Slice_MF_Loose.rds")
 
 
 ## Piercing
@@ -593,7 +593,7 @@ PIE_Female<-setNames(PIE_MF_subset$PIE_F,rownames(PIE_MF_subset))
 #Run pagel's discrete test of correlated evolution
 fit.PIE_MF_Loose <- fitPagel(PIE_MF_subset_Sample,PIE_Male,PIE_Female)
 
-saveRDS(fit.PIE_MF_Loose, "~/fit.PIE_MF_Loose.rds")
+saveRDS(fit.PIE_MF_Loose, "~/Documents/SCCS-PBM/Models/Correlated_Evolution/Loose/Types/fit.PIE_MF_Loose.rds")
 
 ## Enlarged Earlobe Piercing
 # Create subsets of data for correlated evolution
@@ -615,7 +615,7 @@ PIE_LobeEnlarge_Female<-setNames(PIE_LobeEnlarge_MF_subset$PIE_F_Earlobe_Enlarge
 #Run pagel's discrete test of correlated evolution
 fit.PIE_LobeEnlarge_MF <- fitPagel(PIE_LobeEnlarge_MF_subset_Sample,PIE_LobeEnlarge_Male,PIE_LobeEnlarge_Female)
 
-saveRDS(fit.PIE_LobeEnlarge_MF, "~/fit.PIE_LobeEnlarge_MF_Loose.rds")
+saveRDS(fit.PIE_LobeEnlarge_MF, "~/Documents/SCCS-PBM/Models/Correlated_Evolution/Loose/Subtypes/fit.PIE_LobeEnlarge_MF_Loose.rds")
 
 ## Septum Piercing
 # Create subsets of data for correlated evolution
@@ -637,7 +637,7 @@ PIE_Septum_Female<-setNames(PIE_Septum_MF_subset$PIE_F_Nose_Septum,rownames(PIE_
 #Run pagel's discrete test of correlated evolution
 fit.PIE_Septum_MF <- fitPagel(PIE_Septum_MF_subset_Sample,PIE_Septum_Male,PIE_Septum_Female)
 
-saveRDS(fit.PIE_Septum_MF, "~/fit.PIE_Septum_MF_Loose.rds")
+saveRDS(fit.PIE_Septum_MF, "~/Documents/SCCS-PBM/Models/Correlated_Evolution/Loose/Subtypes/fit.PIE_Septum_MF_Loose.rds")
 
 ## Labret Piercing
 # Create subsets of data for correlated evolution
@@ -659,7 +659,7 @@ PIE_Labret_Female<-setNames(PIE_Labret_MF_subset$PIE_F_Lip_Labret,rownames(PIE_L
 #Run pagel's discrete test of correlated evolution
 fit.PIE_Labret_MF <- fitPagel(PIE_Labret_MF_subset_Sample,PIE_Labret_Male,PIE_Labret_Female)
 
-saveRDS(fit.PIE_Labret_MF, "~/fit.PIE_Labret_MF_Loose.rds")
+saveRDS(fit.PIE_Labret_MF, "~/Documents/SCCS-PBM/Models/Correlated_Evolution/Loose/Subtypes/fit.PIE_Labret_MF_Loose.rds")
 
 ## Genital Modification
 #Prune SCCS_Tree to  sample
@@ -675,7 +675,7 @@ GEN_Female<-setNames(GEN_MF_subset$GEN_F,rownames(GEN_MF_subset))
 #Run pagel's discrete test of correlated evolution
 fit.GEN_MF_Loose <- fitPagel(GEN_MF_subset_Sample,GEN_Male,GEN_Female)
 
-saveRDS(fit.GEN_MF_Loose, "~/fit.GEN_MF_Loose.rds")
+saveRDS(fit.GEN_MF_Loose, "~/Documents/SCCS-PBM/Models/Correlated_Evolution/Loose/Types/fit.GEN_MF_Loose.rds")
 
 ## Circumcision and Clitoridectomy
 # Create subsets of data for correlated evolution
@@ -697,7 +697,7 @@ GEN_CircumClitoridectomy_Female<-setNames(GEN_CircumClitoridectomy_MF_subset$GEN
 #Run pagel's discrete test of correlated evolution
 fit.GEN_CircumClitoridectomy_MF <- fitPagel(GEN_CircumClitoridectomy_MF_subset_Sample,GEN_CircumClitoridectomy_Male,GEN_CircumClitoridectomy_Female)
 
-saveRDS(fit.GEN_CircumClitoridectomy_MF, "~/fit.GEN_CircumClitoridectomy_MF_Loose.rds")
+saveRDS(fit.GEN_CircumClitoridectomy_MF, "~/Documents/SCCS-PBM/Models/Correlated_Evolution/Loose/Subtypes/fit.GEN_CircumClitoridectomy_MF_Loose.rds")
 
 ## Circumcision and Clitoral Excision
 # Create subsets of data for correlated evolution
@@ -719,7 +719,7 @@ GEN_CircumClitExcis_Female<-setNames(GEN_CircumClitExcis_MF_subset$GEN_F_Clitora
 #Run pagel's discrete test of correlated evolution
 fit.GEN_CircumClitExcis_MF <- fitPagel(GEN_CircumClitExcis_MF_subset_Sample,GEN_CircumClitExcis_Male,GEN_CircumClitExcis_Female)
 
-saveRDS(fit.GEN_CircumClitExcis_MF, "~/fit.GEN_CircumClitExcis_MF_Loose.rds")
+saveRDS(fit.GEN_CircumClitExcis_MF, "~/Documents/SCCS-PBM/Models/Correlated_Evolution/Loose/Subtypes/fit.GEN_CircumClitExcis_MF_Loose.rds")
 
 ## Circumcision and Clitoral Cutting
 # Create new column that merges clitoridectomy and clitoral excision into one
@@ -751,7 +751,7 @@ GEN_CircumClitorisCut_Female<-setNames(GEN_CircumClitorisCut_MF_subset$GEN_F_Cli
 #Run pagel's discrete test of correlated evolution
 fit.GEN_CircumClitorisCut_MF <- fitPagel(GEN_CircumClitorisCut_MF_subset_Sample,GEN_CircumClitorisCut_Male,GEN_CircumClitorisCut_Female)
 
-saveRDS(fit.GEN_CircumClitorisCut_MF, "~/fit.GEN_CircumClitorisCut_MF_Loose.rds")
+saveRDS(fit.GEN_CircumClitorisCut_MF, "~/Documents/SCCS-PBM/Models/Correlated_Evolution/Loose/Subtypes/fit.GEN_CircumClitorisCut_MF_Loose.rds")
 
 ## Circumcision and Vulva Cutting
 # Create new column that merges clitoridectomy, clitoral excision, labial excision, introcision, and infibulation into one
@@ -791,7 +791,7 @@ GEN_CircumAllCutting_Female<-setNames(GEN_CircumAllCutting_MF_subset$GEN_F_AllCu
 #Run pagel's discrete test of correlated evolution
 fit.GEN_CircumAllCutting_MF <- fitPagel(GEN_CircumAllCutting_MF_subset_Sample,GEN_CircumAllCutting_Male,GEN_CircumAllCutting_Female)
 
-saveRDS(fit.GEN_CircumAllCutting_MF, "~/fit.GEN_CircumAllCutting_MF_Loose.rds")
+saveRDS(fit.GEN_CircumAllCutting_MF, "~/Documents/SCCS-PBM/Models/Correlated_Evolution/Loose/Subtypes/fit.GEN_CircumAllCutting_MF_Loose.rds")
 
 ## Circumcision and Labial Excision
 # Create subsets of data for correlated evolution
@@ -813,7 +813,7 @@ GEN_CircumLabExcise_Female<-setNames(GEN_CircumLabExcise_MF_subset$GEN_F_LabialE
 #Run pagel's discrete test of correlated evolution
 fit.GEN_CircumLabExcise_MF <- fitPagel(GEN_CircumLabExcise_MF_subset_Sample,GEN_CircumLabExcise_Male,GEN_CircumLabExcise_Female)
 
-saveRDS(fit.GEN_CircumLabExcise_MF, "~/fit.GEN_CircumLabExcise_MF_Loose.rds")
+saveRDS(fit.GEN_CircumLabExcise_MF, "~/Documents/SCCS-PBM/Models/Correlated_Evolution/Loose/Subtypes/fit.GEN_CircumLabExcise_MF_Loose.rds")
 
 
 ## Amputation
@@ -830,7 +830,7 @@ AMP_Female<-setNames(AMP_MF_subset$AMP_F,rownames(AMP_MF_subset))
 #Run pagel's discrete test of correlated evolution
 fit.AMP_MF_Loose <- fitPagel(AMP_MF_subset_Sample,AMP_Male,AMP_Female)
 
-saveRDS(fit.AMP_MF_Loose, "~/fit.AMP_MF_Loose.rds")
+saveRDS(fit.AMP_MF_Loose, "~/Documents/SCCS-PBM/Models/Correlated_Evolution/Loose/Types/fit.AMP_MF_Loose.rds")
 
 ## Dental Modification
 #Prune SCCS_Tree to  sample
@@ -846,7 +846,7 @@ DEN_Female<-setNames(DEN_MF_subset$DEN_F,rownames(DEN_MF_subset))
 #Run pagel's discrete test of correlated evolution
 fit.DEN_MF_Loose <- fitPagel(DEN_MF_subset_Sample,DEN_Male,DEN_Female)
 
-saveRDS(fit.DEN_MF_Loose, "~/fit.DEN_MF_Loose.rds")
+saveRDS(fit.DEN_MF_Loose, "~/Documents/SCCS-PBM/Models/Correlated_Evolution/Loose/Types/fit.DEN_MF_Loose.rds")
 
 ## Bone Shaping
 #Prune SCCS_Tree to  sample
@@ -862,7 +862,7 @@ SHA_Female<-setNames(SHA_MF_subset$SHA_F,rownames(SHA_MF_subset))
 #Run pagel's discrete test of correlated evolution
 fit.SHA_MF_Loose <- fitPagel(SHA_MF_subset_Sample,SHA_Male,SHA_Female)
 
-saveRDS(fit.SHA_MF_Loose, "~/fit.SHA_MF_Loose.rds")
+saveRDS(fit.SHA_MF_Loose, "~/Documents/SCCS-PBM/Models/Correlated_Evolution/Loose/Types/fit.SHA_MF_Loose.rds")
 
 ## Cranial modification (exactly the same as general bone shaping)
 # Create subsets of data for correlated evolution
@@ -884,4 +884,4 @@ SHA_Cranial_Female<-setNames(SHA_Cranial_MF_subset$SHA_F_Cranial,rownames(SHA_Cr
 #Run pagel's discrete test of correlated evolution
 fit.SHA_Cranial_MF <- fitPagel(SHA_Cranial_MF_subset_Sample,SHA_Cranial_Male,SHA_Cranial_Female)
 
-saveRDS(fit.SHA_Cranial_MF, "~/fit.SHA_Cranial_MF_Loose.rds")
+saveRDS(fit.SHA_Cranial_MF, "~/Documents/SCCS-PBM/Models/Correlated_Evolution/Loose/Subtypes/fit.SHA_Cranial_MF_Loose.rds")

@@ -7,13 +7,13 @@ library(tidyverse)
 ## TIGHT SAMPLE
 
 #Read in file of SCCS supertree
-SCCS_Tree<-read.tree("~/SCCS_Supertree.tre")
+SCCS_Tree<-read.tree("~/Documents/SCCS-PBM/Data/SCCS_Supertree.tre")
 
 #Ladderize SCCS_Tree
 SCCS_Tree<-ladderize(SCCS_Tree, right = TRUE)
 
 # Read data into R
-SCCS_PBM_PA <- read.csv("~/SCCS_PBM_Data_Tight.csv")
+SCCS_PBM_PA <- read.csv("~/Documents/SCCS-PBM/Data/SCCS_PBM_Data_Tight.csv")
 
 # Replace 'nd' cells with NA
 SCCS_PBM_PA<- replace(SCCS_PBM_PA, SCCS_PBM_PA=='nd', NA)
@@ -83,7 +83,7 @@ Types_GeoRegion_Pages <- brm(
   control = list(adapt_delta = 0.99, max_treedepth = 20)
 )
 
-saveRDS(Types_GeoRegion_Pages, "~/Types_GeoRegion_Pages.rds")
+saveRDS(Types_GeoRegion_Pages, "~/Documents/SCCS-PBM/Models/Richness_GeoRegion/Tight/Types_GeoRegion_Pages.rds")
 
 ## Males and females
 # Males
@@ -100,7 +100,7 @@ Types_M_GeoRegion_Pages <- brm(
   control = list(adapt_delta = 0.995, max_treedepth = 20)
 )
 
-saveRDS(Types_M_GeoRegion_Pages, "~/Types_M_GeoRegion_Pages.rds")
+saveRDS(Types_M_GeoRegion_Pages, "~/Documents/SCCS-PBM/Models/Richness_GeoRegion/Tight/Types_M_GeoRegion_Pages.rds")
 
 # Females
 Types_F_GeoRegion_Pages <- brm(
@@ -116,7 +116,7 @@ Types_F_GeoRegion_Pages <- brm(
   control = list(adapt_delta = 0.995, max_treedepth = 20)
 )
 
-saveRDS(Types_F_GeoRegion_Pages, "~/Types_F_GeoRegion_Pages.rds")
+saveRDS(Types_F_GeoRegion_Pages, "~/Documents/SCCS-PBM/Models/Richness_GeoRegion/Tight/Types_F_GeoRegion_Pages.rds")
 
 # run PBM subtypes and geographic region
 Subtypes_GeoRegion_Pages <- brm(
@@ -131,7 +131,7 @@ Subtypes_GeoRegion_Pages <- brm(
  control = list(adapt_delta = 0.995, max_treedepth = 20)
 )
 
-saveRDS(Subtypes_GeoRegion_Pages, "~/Subtypes_GeoRegion_Pages.rds")
+saveRDS(Subtypes_GeoRegion_Pages, "~/Documents/SCCS-PBM/Models/Richness_GeoRegion/Tight/Subtypes_GeoRegion_Pages.rds")
 
 ## Males and Females
 # Males
@@ -148,7 +148,7 @@ Subtypes_M_GeoRegion_Pages <- brm(
   control = list(adapt_delta = 0.995, max_treedepth = 20)
 )
 
-saveRDS(Subtypes_M_GeoRegion_Pages, "~/Subtypes_M_GeoRegion_Pages.rds")
+saveRDS(Subtypes_M_GeoRegion_Pages, "~/Documents/SCCS-PBM/Models/Richness_GeoRegion/Tight/Subtypes_M_GeoRegion_Pages.rds")
 
 # Females
 Subtypes_F_GeoRegion_Pages <- brm(
@@ -164,18 +164,18 @@ Subtypes_F_GeoRegion_Pages <- brm(
   control = list(adapt_delta = 0.995, max_treedepth = 20)
 )
 
-saveRDS(Subtypes_F_GeoRegion_Pages, "~/Subtypes_F_GeoRegion_Pages.rds")
+saveRDS(Subtypes_F_GeoRegion_Pages, "~/Documents/SCCS-PBM/Models/Richness_GeoRegion/Tight/Subtypes_F_GeoRegion_Pages.rds")
 
 ## LOOSE SAMPLE
 
 #Read in file of SCCS supertree
-SCCS_Tree<-read.tree("~/SCCS_Supertree.tre")
+SCCS_Tree<-read.tree("~/Documents/SCCS-PBM/Data/SCCS_Supertree.tre")
 
 #Ladderize SCCS_Tree
 SCCS_Tree<-ladderize(SCCS_Tree, right = TRUE)
 
 # Read data into R
-SCCS_PBM_PA_Loose <- read.csv("~/SCCS_PBM_Data_Loose.csv")
+SCCS_PBM_PA_Loose <- read.csv("~/Documents/SCCS-PBM/Data/SCCS_PBM_Data_Loose.csv")
 
 # Replace 'nd' cells with NA
 SCCS_PBM_PA_Loose<- replace(SCCS_PBM_PA_Loose, SCCS_PBM_PA_Loose=='nd', NA)
@@ -244,7 +244,7 @@ Types_GeoRegionPages_Loose <- brm(
   control = list(adapt_delta = 0.999, max_treedepth = 20)
 )
 
-saveRDS(Types_GeoRegionPages_Loose, "~/Types_GeoRegion_Pages_Loose.rds")
+saveRDS(Types_GeoRegionPages_Loose, "~/Documents/SCCS-PBM/Models/Richness_GeoRegion/Loose/Types_GeoRegion_Pages_Loose.rds")
 
 # run PBM subtypes and geographic region (with PBM pages control)
 Subtypes_GeoRegionPages_Loose <- brm(
@@ -260,7 +260,7 @@ Subtypes_GeoRegionPages_Loose <- brm(
   control = list(adapt_delta = 0.999, max_treedepth = 20)
 )
 
-saveRDS(Subtypes_GeoRegionPages_Loose, "~/Subtypes_GeoRegion_Pages_Loose.rds")
+saveRDS(Subtypes_GeoRegionPages_Loose, "~/Documents/SCCS-PBM/Models/Richness_GeoRegion/Loose/Subtypes_GeoRegion_Pages_Loose.rds")
 
 ### Males and Females
 ## Types
@@ -278,7 +278,7 @@ Types_M_GeoRegionPages_Loose <- brm(
   control = list(adapt_delta = 0.999, max_treedepth = 20)
 )
 
-saveRDS(Types_M_GeoRegionPages_Loose, "~/Types_M_GeoRegion_Pages_Loose.rds")
+saveRDS(Types_M_GeoRegionPages_Loose, "~/Documents/SCCS-PBM/Models/Richness_GeoRegion/Loose/Types_M_GeoRegion_Pages_Loose.rds")
 
 # Females
 Types_F_GeoRegionPages_Loose <- brm(
@@ -294,7 +294,7 @@ Types_F_GeoRegionPages_Loose <- brm(
   control = list(adapt_delta = 0.999, max_treedepth = 20)
 )
 
-saveRDS(Types_F_GeoRegionPages_Loose, "~/Types_F_GeoRegion_Pages_Loose.rds")
+saveRDS(Types_F_GeoRegionPages_Loose, "~/Documents/SCCS-PBM/Models/Richness_GeoRegion/Loose/Types_F_GeoRegion_Pages_Loose.rds")
 
 ## Subtypes
 # Males
@@ -311,7 +311,7 @@ Subtypes_M_GeoRegionPages_Loose <- brm(
   control = list(adapt_delta = 0.999, max_treedepth = 20)
 )
 
-saveRDS(Subtypes_M_GeoRegionPages_Loose, "~/Subtypes_M_GeoRegion_Pages_Loose.rds")
+saveRDS(Subtypes_M_GeoRegionPages_Loose, "~/Documents/SCCS-PBM/Models/Richness_GeoRegion/Loose/Subtypes_M_GeoRegion_Pages_Loose.rds")
 
 # Females
 Subtypes_F_GeoRegionPages_Loose <- brm(
@@ -327,4 +327,4 @@ Subtypes_F_GeoRegionPages_Loose <- brm(
   control = list(adapt_delta = 0.999, max_treedepth = 20)
 )
 
-saveRDS(Subtypes_F_GeoRegionPages_Loose, "~/Subtypes_F_GeoRegion_Pages_Loose.rds")
+saveRDS(Subtypes_F_GeoRegionPages_Loose, "~/Documents/SCCS-PBM/Models/Richness_GeoRegion/Loose/Subtypes_F_GeoRegion_Pages_Loose.rds")

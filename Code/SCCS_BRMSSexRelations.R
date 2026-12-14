@@ -7,13 +7,13 @@ library(tidyverse)
 ## TIGHT SAMPLE
 
 #Read in file of SCCS supertree
-SCCS_Tree<-read.tree("~/SCCS_Supertree.tre")
+SCCS_Tree<-read.tree("~/Documents/SCCS-PBM/Data/SCCS_Supertree.tre")
 
 #Ladderize SCCS_Tree
 SCCS_Tree<-ladderize(SCCS_Tree, right = TRUE)
 
 # Read data into R
-SCCS_PBM_PA <- read.csv("~/SCCS_PBM_Data_Tight.csv")
+SCCS_PBM_PA <- read.csv("~/Documents/SCCS-PBM/Data/SCCS_PBM_Data_Tight.csv")
 
 # Replace 'nd' cells with NA
 SCCS_PBM_PA<- replace(SCCS_PBM_PA, SCCS_PBM_PA=='nd', NA)
@@ -71,11 +71,12 @@ Types_MF <- brm(
   prior = priors,
   chains = 4,
   iter = 8000,
+  backend = "cmdstanr",
   data2 = list(CX = covarMatrix),
   control = list(adapt_delta = 0.995, max_treedepth = 15)
 )
 
-saveRDS(Types_MF, "~/Types_MF_Tight.rds")
+saveRDS(Types_MF, "~/Documents/SCCS-PBM/Models/Richness_MaleFemale/Tight/Types_MF_Tight.rds")
 
 ## female dependent, male independent
 Types_FM <- brm(
@@ -86,11 +87,12 @@ Types_FM <- brm(
   prior = priors,
   chains = 4,
   iter = 8000,
+  backend = "cmdstanr",
   data2 = list(CX = covarMatrix),
   control = list(adapt_delta = 0.995, max_treedepth = 15)
 )
 
-saveRDS(Types_FM, "~/Types_FM_Tight.rds")
+saveRDS(Types_FM, "~/Documents/SCCS-PBM/Models/Richness_MaleFemale/Tight/Types_FM_Tight.rds")
 
 # Subtypes
 Subtypes_MF_subset <- SCCS_PBM_PA %>%
@@ -106,11 +108,12 @@ Subtypes_MF <- brm(
   prior = priors,
   chains = 4,
   iter = 8000,
+  backend = "cmdstanr",
   data2 = list(CX = covarMatrix),
   control = list(adapt_delta = 0.995, max_treedepth = 15)
 )
 
-saveRDS(Subtypes_MF, "~/Subtypes_MF_Tight.rds")
+saveRDS(Subtypes_MF, "~/Documents/SCCS-PBM/Models/Richness_MaleFemale/Tight/Subtypes_MF_Tight.rds")
 
 ## female dependent, male independent
 Subtypes_FM <- brm(
@@ -121,21 +124,22 @@ Subtypes_FM <- brm(
   prior = priors,
   chains = 4,
   iter = 10000,
+  backend = "cmdstanr",
   data2 = list(CX = covarMatrix),
   control = list(adapt_delta = 0.995, max_treedepth = 15)
 )
 
-saveRDS(Subtypes_FM, "~/Subtypes_FM_Tight.rds")
+saveRDS(Subtypes_FM, "~/Documents/SCCS-PBM/Models/Richness_MaleFemale/Tight/Subtypes_FM_Tight.rds")
 
 ## LOOSE SAMPLE
 #Read in file of SCCS supertree
-SCCS_Tree<-read.tree("~/SCCS_Supertree.tre")
+SCCS_Tree<-read.tree("~/Documents/SCCS-PBM/Data/SCCS_Supertree.tre")
 
 #Ladderize SCCS_Tree
 SCCS_Tree<-ladderize(SCCS_Tree, right = TRUE)
 
 # Read data into R
-SCCS_PBM_PA_Loose <- read.csv("~/SCCS_PBM_Data_Loose.csv")
+SCCS_PBM_PA_Loose <- read.csv("~/Documents/SCCS-PBM/Data/SCCS_PBM_Data_Loose.csv")
 
 # Replace 'nd' cells with NA
 SCCS_PBM_PA_Loose<- replace(SCCS_PBM_PA_Loose, SCCS_PBM_PA_Loose=='nd', NA)
@@ -192,11 +196,12 @@ Types_MF_Loose <- brm(
   prior = priors,
   chains = 4,
   iter = 8000,
+  backend = "cmdstanr",
   data2 = list(CX = covarMatrix),
   control = list(adapt_delta = 0.995, max_treedepth = 15)
 )
 
-saveRDS(Types_MF_Loose, "~/Types_MF_Loose.rds")
+saveRDS(Types_MF_Loose, "~/Documents/SCCS-PBM/Models/Richness_MaleFemale/Loose/Types_MF_Loose.rds")
 
 ## female dependent, male independent
 Types_FM_Loose <- brm(
@@ -212,7 +217,7 @@ Types_FM_Loose <- brm(
   control = list(adapt_delta = 0.995, max_treedepth = 15)
 )
 
-saveRDS(Types_FM_Loose, "~/Types_FM_Loose.rds")
+saveRDS(Types_FM_Loose, "~/Documents/SCCS-PBM/Models/Richness_MaleFemale/Loose/Types_FM_Loose.rds")
 
 # Subtypes
 Subtypes_MF_Loose_subset <- SCCS_PBM_PA_Loose %>%
@@ -233,7 +238,7 @@ Subtypes_MF_Loose <- brm(
   control = list(adapt_delta = 0.995, max_treedepth = 15)
 )
 
-saveRDS(Subtypes_MF_Loose, "~/Subtypes_MF_Loose.rds")
+saveRDS(Subtypes_MF_Loose, "~/Documents/SCCS-PBM/Models/Richness_MaleFemale/Loose/Subtypes_MF_Loose.rds")
 
 ## female dependent, male independent
 Subtypes_FM_Loose <- brm(
@@ -249,5 +254,5 @@ Subtypes_FM_Loose <- brm(
   control = list(adapt_delta = 0.995, max_treedepth = 15)
 )
 
-saveRDS(Subtypes_FM_Loose, "~/Subtypes_FM_Loose.rds")
+saveRDS(Subtypes_FM_Loose, "~/Documents/SCCS-PBM/Models/Richness_MaleFemale/Loose/Subtypes_FM_Loose.rds")
 
